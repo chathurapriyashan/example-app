@@ -1,0 +1,28 @@
+{
+  "name": "example-app",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/chathurapriyashan/example-app#readme",
+  "bugs": {
+    "url": "https://github.com/chathurapriyashan/example-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chathurapriyashan/example-app.git"
+  },
+  "license": "ISC",
+  "author": "chathura priyashan",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "mysql2": "^3.14.4"
+  }
+}
